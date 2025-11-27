@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">Travel Blog</h2>
+        <input type="text" id="searchInput" placeholder="Search posts..." onkeyup="searchPosts()">
+    </nav>
+
+    <!-- Categories -->
+    <div class="categories">
+        <button onclick="filterPosts('all')">All</button>
+        <button onclick="filterPosts('beach')">Beach</button>
+        <button onclick="filterPosts('mountain')">Mountain</button>
+        <button onclick="filterPosts('city')">City</button>
+        <button onclick="filterPosts('culture')">Culture</button>
+        <button onclick="filterPosts('wildlife')">Wildlife</button>
+        <button onclick="filterPosts('desert')">Desert</button>
+    </div>
+
+    <!-- Blog Container -->
+    <div class="container" id="postContainer">
+
+        <a href="post1.html" class="card" data-category="beach">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Beach">
+            <h3>Exploring Maldives</h3>
+            <p>Crystal clear waters, white sand beaches and sunshine…</p>
+        </a>
+
+        <a href="post2.html" class="card" data-category="mountain">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Mountains">
+            <h3>Hiking in the Himalayas</h3>
+            <p>An unforgettable journey through the clouds…</p>
+        </a>
+        <a href="post3.html" class="card" data-category="city">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris">
+            <h3>Exploring Paris</h3>
+            <p>The City of Lights with romantic streets, landmarks, and culture…</p>
+        </a>
+
+        <a href="post4.html" class="card" data-category="culture">
+            <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Fthumb%2Fenamavu-backwaters-thrissur-1727363463_9e721e32f827a3299ad8.webp&w=1080&q=75" alt="Kerala Backwaters">
+            <h3>Kerala Backwaters</h3>
+            <p>Peaceful houseboat rides, coconut trees, and unique local culture…</p>
+        </a>
+
+        <a href="post5.html" class="card" data-category="desert">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaiWw__LFaSEikwOm-C0u2ubSde4J3OYxXpg&s" alt="Dubai Desert">
+            <h3>Dubai Desert Safari</h3>
+            <p>Dune bashing, camel rides, desert sunsets, and cultural shows…</p>
+        </a>
+
+        <a href="post6.html" class="card" data-category="city">
+            <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/0a/d0/95/dd.jpg" alt="Santorini">
+            <h3>Discovering Santorini</h3>
+            <p>White buildings, blue domes, and unforgettable sunsets…</p>
+        </a>
+
+        <a href="post7.html" class="card" data-category="wildlife">
+            <img src="https://www.travelandleisure.com/thmb/yTXraNrnwAhrDXxesOyo_9hGglE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/safari-truck-giraffes-micato-safaris-SAFARIGUIDETIPS0721-2549bb165aa34dc193cb8b6f3958654b.jpg" alt="Kenya Safari">
+            <h3>Safari Adventure in Kenya</h3>
+            <p>Experience lions, elephants, and the Great Migration…</p>
+        </a>
+
+        <a href="post8.html" class="card" data-category="culture">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVBFD5Ep6-trcnY_92vh_fBckz45_K1f3Mbw&s" alt="Kyoto">
+            <h3>Exploring Kyoto, Japan</h3>
+            <p>Temples, bamboo forests, and cherry blossoms await…</p>
+        </a>
+
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Travel Blog. Created by Sweetie ❤️</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
